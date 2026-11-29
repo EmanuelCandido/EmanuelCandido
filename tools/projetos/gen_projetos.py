@@ -24,10 +24,7 @@ FONTES = {
     "barbearia.mp4": ("EmanuelCandido/Portifolio", "assets/projects/barbearia.mp4"),
     "eco.mp4": ("EmanuelCandido/Portifolio", "assets/projects/eco.mp4"),
     "topnote.mp4": ("EmanuelCandido/Portifolio", "assets/projects/topnote.mp4"),
-    "paa-titulo.png": ("EmanuelCandido/porta-a-porta", "docs/media/titulo-itch.png"),
-    "paa-rua.png": ("EmanuelCandido/porta-a-porta", "docs/media/impacto-trato.png"),
-    "paa-chefe.png": ("EmanuelCandido/porta-a-porta", "docs/media/chefe-sindico.png"),
-    "paa-campainha.png": ("EmanuelCandido/porta-a-porta", "docs/media/campainha-minijogo.png"),
+    "noma.mp4": ("EmanuelCandido/Portifolio", "assets/projects/noma.mp4"),
     "ld-pc-qr.png": ("EmanuelCandido/Local-Drop", "docs/images/windows-primeiro-uso.png"),
     "ld-pc.png": ("EmanuelCandido/Local-Drop", "docs/images/windows-inicio.png"),
     "ld-cel-escuro.png": ("EmanuelCandido/Local-Drop", "docs/images/celular-escuro.png"),
@@ -177,14 +174,6 @@ def apresentacao(nome, cenas, segurar=1700, fundir=6, q=70):
     salvar(nome, saida, dur, cenas[0], q)
 
 
-def cena_16x9(arquivo):
-    fundo = painel(GW, GH)
-    w = round(GW * 0.86)
-    h = round(w * 9 / 16)
-    colar(fundo, janela(Image.open(baixar(arquivo)), w, h, round(h * 0.035)), (GW - w) // 2, (GH - h) // 2)
-    return fundo
-
-
 def cena_localdrop(pc, cel):
     fundo = painel(GW, GH)
     pc_im = Image.open(baixar(pc))
@@ -250,7 +239,7 @@ TAREFAS = {
     "barbearia": lambda: cartao_video("barbearia", "barbearia.mp4", 0, 21.3, 3.5, indice_parado=-8),
     "eco-city": lambda: cartao_video("eco-city", "eco.mp4", 9.5, 8.3, 1.4),
     "topnote": lambda: cartao_video("topnote", "topnote.mp4", 5.0, 8.0, 1.35, quadrado=False),
-    "porta-a-porta": lambda: apresentacao("porta-a-porta", [cena_16x9(f"paa-{n}.png") for n in ("titulo", "rua", "chefe", "campainha")]),
+    "noma": lambda: cartao_video("noma", "noma.mp4", 0, 19.2, 3.2, indice_parado=3),
     "localdrop": lambda: apresentacao("localdrop", [cena_localdrop("ld-pc-qr.png", "ld-cel-escuro.png"), cena_localdrop("ld-pc.png", "ld-cel-claro.png")], segurar=2200),
     "myvitory": myvitory,
 }

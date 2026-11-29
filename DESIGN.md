@@ -48,7 +48,8 @@ O GitHub tem tema claro e escuro; as peças escuras aparecem como um painel com 
 - 2026-11-29 — O título do topo saiu do texto do README e ficou só no banner (com `alt`) — o mesmo título duas vezes seguidas.
 - 2026-11-29 — Projetos em painéis escuros 16:10 com grade fina, iguais ao banner, em WebP animado; ClinicCase em painel largo com o "antes e depois" (formulário e caso gerado) — mostra o trabalho funcionando; gerados por `tools/projetos/gen_projetos.py`.
 - 2026-11-29 — Grade de 2 colunas em tabela — no computador é onde o recrutador olha; no celular as colunas ficam estreitas, e isso foi aceito.
-- 2026-11-29 — Porta a Porta e LocalDrop sem vídeo: capturas que se fundem; MyVitory com imagem parada — só existem capturas desses projetos.
+- 2026-11-29 — LocalDrop sem vídeo: capturas que se fundem; MyVitory com imagem parada — só existem capturas desses projetos.
+- 2026-11-29 — NOMA no lugar do Porta a Porta na grade, com o vídeo do portfólio — decisão do dono.
 - 2026-11-29 — Toda animação tem versão parada em `<picture>` com `prefers-reduced-motion` — o GitHub mantém o `<picture>` e respeita o ajuste do sistema.
 
 ## Perguntas em aberto

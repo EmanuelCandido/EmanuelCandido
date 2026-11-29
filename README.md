@@ -49,10 +49,10 @@ Jogo 3D sobre sustentabilidade, sob encomenda para o Inovatech do Colégio Prop�
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/EmanuelCandido/porta-a-porta"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/porta-a-porta-parado.webp" /><img src="assets/projetos/porta-a-porta.webp" alt="Porta a Porta: tela de título, rua à noite, luta contra o chefe e o minijogo da campainha." width="100%" /></picture></a>
-<br><b><a href="https://github.com/EmanuelCandido/porta-a-porta">Porta a Porta</a></b><br>
-Roguelite de Halloween feito numa game jam e <a href="https://emanuelcandido.itch.io/porta-a-porta">publicado no itch.io</a>.<br>
-<code>Phaser</code>
+<a href="https://github.com/EmanuelCandido/Trabalho-da-3-Avalia-o-Projeto-de-Banco-de-Dados"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/noma-parado.webp" /><img src="assets/projetos/noma.webp" alt="NOMA: vitrine da loja, página do produto, carrinho e busca no catálogo." width="100%" /></picture></a>
+<br><b><a href="https://github.com/EmanuelCandido/Trabalho-da-3-Avalia-o-Projeto-de-Banco-de-Dados">NOMA</a></b><br>
+Loja virtual de roupas com três bancos de dados (PostgreSQL, MongoDB e Redis), feita em dupla para a faculdade. <a href="https://noma-demo-six.vercel.app">Ver no ar</a>.<br>
+<code>Flask</code> <code>MongoDB</code> <code>Redis</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/EmanuelCandido/Local-Drop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/localdrop-parado.webp" /><img src="assets/projetos/localdrop.webp" alt="LocalDrop: a janela no Windows e a página no celular, conectados pela mesma rede Wi-Fi." width="100%" /></picture></a>
