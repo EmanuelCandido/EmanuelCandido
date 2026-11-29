@@ -1,0 +1,41 @@
+name: Painel de atividade
+
+# Atualiza assets/atividade.svg toda segunda de manhã (horário de Teresina).
+# Se a API falhar, o script para antes de gravar e o painel da semana anterior continua no ar.
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install fonttools brotli
+
+      - name: Gerar o painel
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/atividade/gen_atividade.py
+
+      - name: Commitar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/atividade.svg
+          if git diff --cached --quiet; then
+            echo "O painel não mudou."
+          else
+            git commit -m "Atualiza o painel de atividade"
+            git push
+          fi

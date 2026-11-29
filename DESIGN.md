@@ -51,6 +51,10 @@ O GitHub tem tema claro e escuro; as peças escuras aparecem como um painel com 
 - 2026-11-29 — LocalDrop sem vídeo: capturas que se fundem; MyVitory com imagem parada — só existem capturas desses projetos.
 - 2026-11-29 — NOMA no lugar do Porta a Porta na grade, com o vídeo do portfólio — decisão do dono.
 - 2026-11-29 — Toda animação tem versão parada em `<picture>` com `prefers-reduced-motion` — o GitHub mantém o `<picture>` e respeita o ajuste do sistema.
+- 2026-11-29 — Os cartões do profile-summary-cards saíram; entrou um painel de atividade próprio (`assets/atividade.svg`): contribuições no último ano, dias ativos, maior sequência e colunas por mês, com o mês atual em branco — os cartões cortavam o nome, destacavam números fracos e vinham em inglês.
+- 2026-11-29 — Sem gráfico de linguagens — decisão do dono: medido em bytes, o Java aparece em 3º e contradiz o banner; os ícones de Ferramentas já mostram a stack.
+- 2026-11-29 — Sem calendário de contribuições no README — o perfil do GitHub já mostra o dele logo abaixo.
+- 2026-11-29 — Painel atualizado toda segunda pelo workflow `atividade.yml` (antes era um commit de robô por dia); no celular o SVG troca para rótulos maiores e mais curtos por media query interna.
 
 ## Perguntas em aberto
 - Painel escuro também no tema claro do GitHub (assumido), ou uma versão clara do banner?

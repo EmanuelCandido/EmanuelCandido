@@ -94,6 +94,4 @@ App Android que refaz a semana de treino quando você falta.<br>
 
 ### No GitHub
 
-<img src="./profile-summary-card-output/github_dark/0-profile-details-pt.svg" alt="Contribuições no último ano" />
-
-<img src="./profile-summary-card-output/github_dark/1-repos-per-language-pt.svg" alt="Linguagens mais usadas nos repositórios" /> <img src="./profile-summary-card-output/github_dark/3-stats-pt.svg" alt="Estatísticas do GitHub" />
+<img src="assets/atividade.svg" alt="Atividade no GitHub no último ano: total de contribuições, dias ativos, maior sequência e contribuições por mês." width="100%" />
