@@ -1,7 +1,7 @@
-### Construo APIs em Java e Spring&nbsp;Boot.<br>Nas horas vagas, faço jogos que rodam no navegador.
+<a href="https://emanuelcandido.github.io/Portifolio/"><img src="assets/banner.svg" alt="Backend com Java e Spring Boot. Crachá de Emanuel Cândido, Engenheiro de Software." width="100%" /></a>
 
 Estudo Engenharia de Software na UNIFSA, em Teresina (PI), e faço iniciação científica com IA generativa.
-**Procuro estágio em back-end ou full stack.**
+Nas horas vagas, faço jogos que rodam no navegador. **Procuro estágio em back-end ou full stack.**
 
 <a href="https://www.linkedin.com/in/emanuelcandidodasilvalima/"><img src="https://img.shields.io/badge/LinkedIn-30363d?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:emanoelcandidolima@gmail.com"><img src="https://img.shields.io/badge/E--mail-30363d?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
@@ -9,9 +9,9 @@ Estudo Engenharia de Software na UNIFSA, em Teresina (PI), e faço iniciação c
 <a href="https://emanuelcandido.itch.io/"><img src="https://img.shields.io/badge/itch.io-30363d?style=flat-square&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
 <a href="https://www.instagram.com/_emanuel_1/"><img src="https://img.shields.io/badge/Instagram-30363d?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
----
-
 ### ClinicCase, minha pesquisa no&nbsp;PIBIC
+
+<a href="https://cliniccase.site"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/cliniccase-parado.webp" /><img src="assets/projetos/cliniccase.webp" alt="ClinicCase: o professor preenche os parâmetros do caso e a IA devolve o prontuário simulado." width="100%" /></picture></a>
 
 O professor escolhe a especialidade e o diagnóstico. A IA monta o caso clínico e as perguntas em cerca de
 20 segundos, e o professor revisa antes de publicar. Cuido de todo o back-end, em Java e Spring Boot.
@@ -32,18 +32,50 @@ No ar em [cliniccase.site](https://cliniccase.site).
 
 ### Outros projetos
 
-- **[Sistema de barbearia](https://github.com/EmanuelCandido/Sistema-de-barbeiro)**: agendamento pelo
-  celular e painel para o dono, sob encomenda para uma barbearia de Teresina. `React` `Firebase`
-- **[Eco City](https://github.com/EmanuelCandido/Jogo_INOVATECH)**: jogo 3D sobre sustentabilidade,
-  sob encomenda para o Inovatech do Colégio Propósito. `Three.js`
-- **[Porta a Porta](https://github.com/EmanuelCandido/porta-a-porta)**: roguelite de Halloween feito
-  numa game jam e [publicado no itch.io](https://emanuelcandido.itch.io/porta-a-porta). `Phaser`
-- **[LocalDrop](https://github.com/EmanuelCandido/Local-Drop)**: passa arquivos entre o PC e o celular
-  pelo Wi-Fi, sem cabo, nuvem ou app. `Go`
-- **[TopNote](https://github.com/EmanuelCandido/TopNote)**: notas para Windows que abrem por um atalho
-  e ficam só no seu computador. `Tauri` `Rust`
-- **[MyVitory](https://github.com/EmanuelCandido/MyVitory)**: app Android que refaz a semana de treino
-  quando você falta. `Kotlin`
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmanuelCandido/Sistema-de-barbeiro"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/barbearia-parado.webp" /><img src="assets/projetos/barbearia.webp" alt="Sistema de barbearia: o cliente escolhe o serviço, o dia e o horário e confirma o agendamento." width="100%" /></picture></a>
+<br><b><a href="https://github.com/EmanuelCandido/Sistema-de-barbeiro">Sistema de barbearia</a></b><br>
+Agendamento pelo celular e painel para o dono, sob encomenda para uma barbearia de Teresina.<br>
+<code>React</code> <code>Firebase</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmanuelCandido/Jogo_INOVATECH"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/eco-city-parado.webp" /><img src="assets/projetos/eco-city.webp" alt="Eco City: o terreno cheio de lixo é limpo e as árvores voltam a crescer." width="100%" /></picture></a>
+<br><b><a href="https://github.com/EmanuelCandido/Jogo_INOVATECH">Eco City</a></b><br>
+Jogo 3D sobre sustentabilidade, sob encomenda para o Inovatech do Colégio Propósito.<br>
+<code>Three.js</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmanuelCandido/porta-a-porta"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/porta-a-porta-parado.webp" /><img src="assets/projetos/porta-a-porta.webp" alt="Porta a Porta: tela de título, rua à noite, luta contra o chefe e o minijogo da campainha." width="100%" /></picture></a>
+<br><b><a href="https://github.com/EmanuelCandido/porta-a-porta">Porta a Porta</a></b><br>
+Roguelite de Halloween feito numa game jam e <a href="https://emanuelcandido.itch.io/porta-a-porta">publicado no itch.io</a>.<br>
+<code>Phaser</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmanuelCandido/Local-Drop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/localdrop-parado.webp" /><img src="assets/projetos/localdrop.webp" alt="LocalDrop: a janela no Windows e a página no celular, conectados pela mesma rede Wi-Fi." width="100%" /></picture></a>
+<br><b><a href="https://github.com/EmanuelCandido/Local-Drop">LocalDrop</a></b><br>
+Passa arquivos entre o PC e o celular pelo Wi-Fi, sem cabo, nuvem ou app.<br>
+<code>Go</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmanuelCandido/TopNote"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projetos/topnote-parado.webp" /><img src="assets/projetos/topnote.webp" alt="TopNote: a janela de notas abre por um atalho e a nota é escrita na hora." width="100%" /></picture></a>
+<br><b><a href="https://github.com/EmanuelCandido/TopNote">TopNote</a></b><br>
+Notas para Windows que abrem por um atalho e ficam só no seu computador.<br>
+<code>Tauri</code> <code>Rust</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmanuelCandido/MyVitory"><img src="assets/projetos/myvitory.webp" alt="MyVitory: o treino da semana se ajusta quando você falta um dia." width="100%" /></a>
+<br><b><a href="https://github.com/EmanuelCandido/MyVitory">MyVitory</a></b><br>
+App Android que refaz a semana de treino quando você falta.<br>
+<code>Kotlin</code>
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>Mais dois projetos</b></summary>
