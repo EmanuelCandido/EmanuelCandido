@@ -1,102 +1,67 @@
-## Emanuel Cândido da Silva Lima
+### Construo APIs em Java e Spring Boot. Nas horas vagas, faço jogos que rodam no navegador.
 
-Engenharia de Software · Centro Universitário Santo Agostinho (UNIFSA) · Teresina, PI
+Estudo Engenharia de Software na UNIFSA, em Teresina (PI), e faço iniciação científica com IA generativa.
+**Procuro estágio em back-end ou full stack.**
 
-[emanoelcandidolima@gmail.com](mailto:emanoelcandidolima@gmail.com) ·
-[LinkedIn](https://www.linkedin.com/in/emanuelcandidodasilvalima/) ·
-[Portfólio](https://emanuelcandido.github.io/Portifolio/) ·
-[itch.io](https://emanuelcandido.itch.io/)
-
-Estou no quarto período de Engenharia de Software e trabalho com back-end em Java e Spring Boot. Desde
-março de 2026 faço iniciação científica no PIBIC, onde desenvolvo a API de uma plataforma que usa
-IA generativa para montar casos clínicos usados por professores da área da saúde. Fora da pesquisa,
-faço sistemas sob encomenda e projetos próprios, alguns deles em uso hoje.
-
-Procuro estágio em desenvolvimento back-end ou full stack.
+<a href="https://www.linkedin.com/in/emanuelcandidodasilvalima/"><img src="https://img.shields.io/badge/LinkedIn-30363d?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:emanoelcandidolima@gmail.com"><img src="https://img.shields.io/badge/E--mail-30363d?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://emanuelcandido.github.io/Portifolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-30363d?style=flat-square&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
+<a href="https://emanuelcandido.itch.io/"><img src="https://img.shields.io/badge/itch.io-30363d?style=flat-square&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
+<a href="https://www.instagram.com/_emanuel_1/"><img src="https://img.shields.io/badge/Instagram-30363d?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 ---
 
-### Pesquisa
+### ClinicCase, minha pesquisa no PIBIC
 
-**Iniciação científica (PIBIC)**, Centro Universitário Santo Agostinho · mar. 2026 – atual
+O professor escolhe a especialidade e o diagnóstico. A IA monta o caso clínico e as perguntas em cerca de
+20 segundos, e o professor revisa antes de publicar. Cuido de todo o back-end, em Java e Spring Boot.
+No ar em [cliniccase.site](https://cliniccase.site).
 
-[ClinicCase](https://github.com/EmanuelCandido/ClinicCase): geração de casos clínicos e perguntas
-avaliativas com LLM e recuperação de contexto (RAG), para o ensino em saúde. O professor define a
-especialidade, o diagnóstico esperado e o objetivo de aprendizagem; a plataforma gera o caso em cerca
-de 20 segundos, e o professor revisa e publica.
+<details>
+<summary><b>Como funciona por dentro</b></summary>
+<br>
 
-- Sou responsável pelo back-end: API REST em Spring Boot, autenticação JWT com Spring Security,
-  integração com o modelo via Spring AI e 23 migrações versionadas com Flyway.
-- A API valida a coerência clínica antes e depois da geração, registra a proveniência do conteúdo
-  gerado e deixa as respostas discursivas para revisão humana do professor.
-- Trabalho apresentado no **Opala Tech V** (IFPI) e no **DELTA Saúde 2026**. Em produção em
-  [cliniccase.site](https://cliniccase.site).
+- API REST em Spring Boot, com login por JWT (Spring Security).
+- Integração com o modelo pelo Spring AI e recuperação de contexto (RAG).
+- PostgreSQL com 23 migrações versionadas no Flyway.
+- Confere a coerência clínica antes e depois de gerar e registra a origem de cada conteúdo.
+- As respostas discursivas ficam para o professor corrigir.
+- Apresentado no Opala Tech V (IFPI) e no DELTA Saúde 2026.
 
-### Experiência
+</details>
 
-| Período | Atividade |
-| --- | --- |
-| mar. 2026 – atual | **Pesquisador PIBIC**, desenvolvimento back-end · UNIFSA |
-| set. – out. 2026 | **Desenvolvedor de jogos (freelance)**, Inovatech · Colégio Propósito. Fiz com um colega o [Eco City](https://github.com/EmanuelCandido/Jogo_INOVATECH), jogo 3D no navegador sobre sustentabilidade que a turma apresentou no Inovatech. |
-| jul. – out. 2026 | **Desenvolvedor full stack (freelance)**, barbearia em Teresina. [Sistema de agendamento](https://github.com/EmanuelCandido/Sistema-de-barbeiro) com app para clientes e painel para o dono, em React e Firebase. |
+### Outros projetos
 
-### Projetos
+- **[Sistema de barbearia](https://github.com/EmanuelCandido/Sistema-de-barbeiro)**: agendamento pelo
+  celular e painel para o dono, sob encomenda para uma barbearia de Teresina. `React` `Firebase`
+- **[Eco City](https://github.com/EmanuelCandido/Jogo_INOVATECH)**: jogo 3D sobre sustentabilidade,
+  sob encomenda para o Inovatech do Colégio Propósito. `Three.js`
+- **[Porta a Porta](https://github.com/EmanuelCandido/porta-a-porta)**: roguelite de Halloween feito
+  numa game jam e [publicado no itch.io](https://emanuelcandido.itch.io/porta-a-porta). `Phaser`
+- **[LocalDrop](https://github.com/EmanuelCandido/Local-Drop)**: passa arquivos entre o PC e o celular
+  pelo Wi-Fi, sem cabo, nuvem ou app. `Go`
+- **[TopNote](https://github.com/EmanuelCandido/TopNote)**: notas para Windows que abrem por um atalho
+  e ficam só no seu computador. `Tauri` `Rust`
+- **[MyVitory](https://github.com/EmanuelCandido/MyVitory)**: app Android que refaz a semana de treino
+  quando você falta. `Kotlin`
 
-**Sob encomenda**
+<details>
+<summary><b>Mais dois projetos</b></summary>
+<br>
 
-- [**Sistema de barbearia**](https://github.com/EmanuelCandido/Sistema-de-barbeiro) — agendamento
-  mobile, painel administrativo e regras de segurança do Firestore testadas. React, TypeScript, Firebase.
-- [**Link na Bio**](https://github.com/EmanuelCandido/link-na-bio) — página de links para um personal
-  trainer, com painel de edição e métricas próprias, sem frameworks. Node.js, Netlify.
-- [**Eco City**](https://github.com/EmanuelCandido/Jogo_INOVATECH) — jogo educativo 3D para o
-  Inovatech. React, Three.js, TypeScript.
+- **[Link na Bio](https://github.com/EmanuelCandido/link-na-bio)**: página de links com painel e
+  métricas próprias, sob encomenda para um personal trainer. `Node.js`
+- **[Vendas e estoque](https://github.com/EmanuelCandido/Estoque-de-vendas)**: trabalho de Banco de
+  Dados que usa View, Function e Procedure reais do PostgreSQL. `Flask` `PL/pgSQL`
 
-**Pessoais**
-
-- [**TopNote**](https://github.com/EmanuelCandido/TopNote) — app de notas para Windows que abre por um
-  atalho global e guarda tudo localmente. Tauri, Rust, React, SQLite.
-- [**Porta a Porta**](https://github.com/EmanuelCandido/porta-a-porta) — roguelite de Halloween feito
-  para uma game jam e [publicado no itch.io](https://emanuelcandido.itch.io/porta-a-porta), com
-  simulação determinística e testes de ponta a ponta. Phaser 4, TypeScript.
-- [**MyVitory**](https://github.com/EmanuelCandido/MyVitory) — app Android que recalcula a semana de
-  treino quando você falta, respeitando o descanso de cada músculo. Kotlin, Jetpack Compose, Room.
-
-**Acadêmicos**
-
-- [**Vendas e estoque**](https://github.com/EmanuelCandido/Estoque-de-vendas) — trabalho de Projeto de
-  Banco de Dados: aplicação ligada a View, Function e Procedure reais do PostgreSQL. Python, Flask,
-  PL/pgSQL.
-
-### Formação
-
-**Bacharelado em Engenharia de Software** · UNIFSA · fev. 2025 – dez. 2028 (previsto)
-
-Disciplinas relevantes: Programação Orientada a Objetos, Estrutura de Dados,
-Projeto de Banco de Dados, Design e Arquitetura de Software, Análise e Projeto de Software e
-Verificação e Validação de Software.
-
-Extensão: *Git e GitHub na Prática* (UNIFSA).
+</details>
 
 ### Ferramentas
 
-**Na pesquisa:** Java, Spring Boot, Spring Security, JPA/Hibernate, PostgreSQL, Flyway, Docker,
-JUnit, GitHub Actions, Git.
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,githubactions,git,ts,react,vite,py,flask,go,rust,tauri,kotlin,firebase,threejs&perline=9" alt="Java, Spring, PostgreSQL, Docker, GitHub Actions, Git, TypeScript, React, Vite, Python, Flask, Go, Rust, Tauri, Kotlin, Firebase e Three.js" />
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,githubactions,git" alt="Java, Spring, PostgreSQL, Docker, GitHub Actions e Git" />
+### No GitHub
 
-**Também uso:** TypeScript, React, Vite, Python, Flask, Firebase, Three.js, Tauri e Rust, Kotlin.
-
-<img src="https://skillicons.dev/icons?i=ts,react,vite,py,flask,firebase,threejs,tauri,rust,kotlin" alt="TypeScript, React, Vite, Python, Flask, Firebase, Three.js, Tauri, Rust e Kotlin" />
-
-### Atividade no GitHub
-
-<img src="./profile-summary-card-output/github_dark/0-profile-details-pt.svg" alt="Resumo do perfil no GitHub" />
+<img src="./profile-summary-card-output/github_dark/0-profile-details-pt.svg" alt="Contribuições no último ano" />
 
 <img src="./profile-summary-card-output/github_dark/1-repos-per-language-pt.svg" alt="Linguagens mais usadas nos repositórios" /> <img src="./profile-summary-card-output/github_dark/3-stats-pt.svg" alt="Estatísticas do GitHub" />
-
-### Contato
-
-<a href="https://www.linkedin.com/in/emanuelcandidodasilvalima/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-<a href="mailto:emanoelcandidolima@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="E-mail" /></a>
-<a href="https://github.com/EmanuelCandido"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-<a href="https://www.instagram.com/_emanuel_1/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
