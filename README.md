@@ -1,4 +1,4 @@
-### Construo APIs em Java e Spring Boot.<br>Nas horas vagas, faço jogos que rodam no navegador.
+### Construo APIs em Java e Spring&nbsp;Boot.<br>Nas horas vagas, faço jogos que rodam no navegador.
 
 Estudo Engenharia de Software na UNIFSA, em Teresina (PI), e faço iniciação científica com IA generativa.
 **Procuro estágio em back-end ou full stack.**
@@ -11,7 +11,7 @@ Estudo Engenharia de Software na UNIFSA, em Teresina (PI), e faço iniciação c
 
 ---
 
-### ClinicCase, minha pesquisa no PIBIC
+### ClinicCase, minha pesquisa no&nbsp;PIBIC
 
 O professor escolhe a especialidade e o diagnóstico. A IA monta o caso clínico e as perguntas em cerca de
 20 segundos, e o professor revisa antes de publicar. Cuido de todo o back-end, em Java e Spring Boot.
