@@ -1,7 +1,7 @@
 <a href="https://emanuelcandido.github.io/Portifolio/"><img src="assets/banner.svg" alt="Backend com Java e Spring Boot. Crachá de Emanuel Cândido, Engenheiro de Software." width="100%" /></a>
 
 Estudo Engenharia de Software na UNIFSA, em Teresina (PI), e faço iniciação científica com IA generativa.
-Nas horas vagas, faço jogos que rodam no navegador. **Procuro estágio em back-end ou full stack.**
+Nas horas vagas, crio jogos que rodam no navegador. **Procuro estágio em back-end ou full stack.**
 
 <a href="https://www.linkedin.com/in/emanuelcandidodasilvalima/"><img src="https://img.shields.io/badge/LinkedIn-30363d?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:emanoelcandidolima@gmail.com"><img src="https://img.shields.io/badge/E--mail-30363d?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
